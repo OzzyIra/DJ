@@ -1,0 +1,13 @@
+# Virtual environments
+djenv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Django
+__pycache__/
+*.pyc
+db.sqlite3
+*.log
